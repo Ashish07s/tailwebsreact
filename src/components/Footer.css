@@ -1,0 +1,195 @@
+.supporters {
+  padding: 54px 40px;
+  background: #fafafa;
+  border-top: 1px solid #eee;
+  text-align: center;
+}
+
+.supporters-heading {
+  font-size: 22px;
+  font-weight: 700;
+  color: #1a1a2e;
+  margin: 0 0 28px;
+}
+
+.supporters-heading em {
+  font-style: italic;
+  font-weight: 400;
+}
+
+.supporters-logos {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 36px;
+}
+
+.supporter-name {
+  font-size: 12px;
+  font-weight: 700;
+  color: #999;
+  text-transform: uppercase;
+  letter-spacing: 0.6px;
+}
+
+/* Footer */
+.footer {
+  background: #1a1a2e;
+  color: #a8c7e8;
+  padding: 54px 40px 28px;
+}
+
+.footer-grid {
+  display: grid;
+  grid-template-columns: 1.4fr 1fr 1.4fr;
+  gap: 48px;
+  margin-bottom: 40px;
+}
+
+.footer-logo {
+  display: flex;
+  align-items: center;
+  margin-bottom: 14px;
+}
+
+.footer-logo .logo-e {
+  font-size: 22px;
+  font-weight: 900;
+  color: #f47920;
+}
+
+.footer-logo .logo-gov {
+  font-size: 18px;
+  font-weight: 900;
+  color: #fff;
+}
+
+.footer-tagline {
+  font-size: 13px;
+  line-height: 1.7;
+  max-width: 240px;
+  margin: 0 0 18px;
+}
+
+.footer-socials {
+  display: flex;
+  gap: 14px;
+}
+
+.social-icon {
+  color: #a8c7e8;
+  text-decoration: none;
+  font-size: 16px;
+  transition: color 0.2s;
+}
+
+.social-icon:hover {
+  color: #f47920;
+}
+
+.footer-col-heading {
+  font-size: 14px;
+  font-weight: 700;
+  color: #fff;
+  margin: 0 0 14px;
+}
+
+.footer-links-col {
+  display: flex;
+  flex-direction: column;
+  gap: 0;
+}
+
+.footer-link {
+  font-size: 13px;
+  color: #a8c7e8;
+  text-decoration: none;
+  padding: 5px 0;
+  transition: color 0.2s;
+}
+
+.footer-link:hover {
+  color: #f47920;
+}
+
+.footer-subscribe-text {
+  font-size: 13px;
+  line-height: 1.7;
+  margin: 0 0 16px;
+}
+
+.subscribe-form {
+  display: flex;
+  max-width: 280px;
+}
+
+.subscribe-input {
+  flex: 1;
+  padding: 10px 14px;
+  border: none;
+  border-radius: 4px 0 0 4px;
+  font-size: 13px;
+  font-family: inherit;
+  outline: none;
+}
+
+.subscribe-btn {
+  background: #f47920;
+  color: #fff;
+  border: none;
+  border-radius: 0 4px 4px 0;
+  padding: 10px 16px;
+  font-size: 20px;
+  cursor: pointer;
+  font-weight: 900;
+  transition: background 0.2s;
+}
+
+.subscribe-btn:hover {
+  background: #d96810;
+}
+
+.footer-bottom {
+  border-top: 1px solid rgba(255, 255, 255, 0.1);
+  padding-top: 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 12px;
+  font-size: 12px;
+  color: #6c8faa;
+}
+
+.footer-bottom-links {
+  display: flex;
+  gap: 24px;
+}
+
+.footer-bottom-links a {
+  color: #6c8faa;
+  text-decoration: none;
+  transition: color 0.2s;
+}
+
+.footer-bottom-links a:hover {
+  color: #fff;
+}
+
+@media (max-width: 900px) {
+  .footer-grid {
+    grid-template-columns: 1fr;
+    gap: 32px;
+  }
+  .supporters {
+    padding: 40px 20px;
+  }
+  .footer {
+    padding: 40px 20px 24px;
+  }
+  .footer-bottom {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+}

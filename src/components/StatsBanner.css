@@ -1,0 +1,77 @@
+.stats-banner {
+  position: relative;
+  background: #1a1a2e;
+  padding: 60px 40px;
+  overflow: hidden;
+}
+
+.stats-bg {
+  position: absolute;
+  inset: 0;
+  background-image: url("https://images.unsplash.com/photo-1529156069898-49953e39b3ac?w=1400&q=50");
+  background-size: cover;
+  background-position: center;
+  opacity: 0.1;
+}
+
+.stats-content {
+  position: relative;
+  z-index: 1;
+}
+
+.stats-big-number {
+  font-size: 58px;
+  font-weight: 900;
+  color: #fff;
+  margin: 0 0 8px;
+  letter-spacing: -2px;
+  line-height: 1;
+}
+
+.stats-subtitle {
+  color: #a8c7e8;
+  font-size: 14px;
+  margin: 0 0 36px;
+}
+
+.stats-row {
+  display: flex;
+  align-items: center;
+  gap: 40px;
+}
+
+.stat-item .stat-value {
+  font-size: 30px;
+  font-weight: 800;
+  color: #fff;
+  margin: 0 0 4px;
+}
+
+.stat-item .stat-label {
+  font-size: 13px;
+  color: #a8c7e8;
+  margin: 0;
+}
+
+.stat-divider {
+  width: 1px;
+  height: 48px;
+  background: rgba(255, 255, 255, 0.2);
+}
+
+@media (max-width: 768px) {
+  .stats-banner {
+    padding: 40px 20px;
+  }
+  .stats-big-number {
+    font-size: 36px;
+  }
+  .stats-row {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 20px;
+  }
+  .stat-divider {
+    display: none;
+  }
+}
